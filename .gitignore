@@ -1,0 +1,19 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# PowerShell local artifacts
+*.ps1xml
+*.psd1.backup
+
+# Local captures or private samples
+captures/
+private/
+local/
+
